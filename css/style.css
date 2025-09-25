@@ -1,0 +1,121 @@
+/* css/style.css */
+/* تصميم بسيط وواضح - كود طالب */
+
+:root {
+  --primary:#2b6cb0;
+  --muted:#666;
+  --bg:#e7f0f0;
+  --card:#fff;
+  --text:#222;
+}
+
+  
+  *{box-sizing:border-box}
+  body{
+    font-family: "Arial", sans-serif;
+    margin:0;
+    background:var(--bg);
+    color:#222;
+    line-height:1.4;
+  }
+  
+  .container{
+    width:95%;
+    max-width:1100px;
+    margin:0 auto;
+    padding:20px 0;
+  }
+  
+  /* Header */
+  .header-inner{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:10px;
+    padding:12px 0;
+  }
+  .logo{margin:0;font-size:1.6rem}
+  .nav-list{list-style:none;padding:0;margin:0;display:flex;gap:12px}
+  .nav-list a{ text-decoration:none;color:var(--muted); padding:6px 8px; }
+  .nav-list a.active{ color:var(--primary); font-weight:bold }
+  
+  /* Hero */
+  .hero{
+    background: linear-gradient(180deg, rgb(255, 255, 255), transparent);
+    border-radius:8px;
+    padding:24px;
+    margin-bottom:18px;
+  }
+  
+  /* Buttons */
+  .btn{
+    display:inline-block;
+    background:var(--primary);
+    color:#fff;
+    padding:8px 14px;
+    border-radius:6px;
+    text-decoration:none;
+    border:none;
+    cursor:pointer;
+  }
+  .btn.small{ padding:6px 10px; font-size:0.9rem }
+  .btn.outline{ background:transparent; border:1px solid var(--primary); color:var(--primary) }
+  
+  /* Features */
+  .features{ display:flex; gap:12px; flex-wrap:wrap }
+  .features article{ background:var(--card); padding:14px; border-radius:6px; flex:1 1 200px }
+  
+  /* Products grid */
+  .products-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap:16px;
+    margin-top:16px;
+  }
+  .product-card{
+    background:var(--card);
+    padding:12px;
+    border-radius:8px;
+    text-align:center;
+    box-shadow:0 1px 3px rgba(0,0,0,0.05);
+  }
+  
+  /* صورة المنتج - نفس الحجم دائما */
+  .product-img{
+    width:200px;
+    height:200px;
+    object-fit:cover;
+    display:block;
+    margin:0 auto 10px;
+    border-radius:6px;
+  }
+  
+  /* تفاصيل منتج */
+  .product-detail{ display:flex; gap:20px; align-items:flex-start; padding:20px; background:var(--card); border-radius:8px }
+  .detail-img{ width:320px; height:320px; object-fit:cover; border-radius:8px }
+  .detail-info{ flex:1 }
+  
+  /* جدول السلة */
+  table{ width:100%; border-collapse:collapse; background:var(--card); border-radius:8px; overflow:hidden }
+  table th, table td{ padding:8px; text-align:right; border-bottom:1px solid #eee }
+  
+  /* Forms */
+  .form-basic{ background:var(--card); padding:12px; border-radius:8px; display:flex; flex-direction:column; gap:10px }
+  .form-basic label{ display:flex; flex-direction:column; font-size:0.95rem }
+  .form-basic input, .form-basic textarea, .form-basic select{ padding:8px; border:1px solid #ddd; border-radius:6px }
+  
+  /* Responsive */
+  @media (max-width:700px){
+    .header-inner{ flex-direction:column; align-items:flex-start }
+    .product-img{ width:150px; height:150px }
+    .detail-img{ width:100%; height:auto; max-height:400px }
+    .product-detail{ flex-direction:column; align-items:center }
+  }
+  
+  /* بسيط - خطأ رسالة */
+  .form-error{ color:red }
+  
+  /* بحث */
+  .search-row{ margin:10px 0; }
+  #searchInput{ padding:8px; width:100%; border:1px solid #ccc; border-radius:6px }
+  
